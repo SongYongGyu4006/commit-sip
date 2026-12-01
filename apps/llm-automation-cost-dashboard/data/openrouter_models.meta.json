@@ -2,10 +2,10 @@
  "id": "openrouter_models",
  "name": "OpenRouter 모델·가격 목록",
  "url": "https://openrouter.ai/api/v1/models",
- "fetched_at": "2026-12-01T04:03:20",
+ "fetched_at": "2026-12-02T04:02:04",
  "terms": "공개 목록(키 없음)",
  "cors": true,
- "items": 469,
- "bytes": 980224,
+ "items": 470,
+ "bytes": 978913,
  "trimmed": false
 }
