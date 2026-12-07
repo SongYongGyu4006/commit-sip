@@ -20,6 +20,7 @@
 
 ## 최근 글
 
+- [icm-architect 받아서 돌려봤다: 작업이 폴더 구조가 되는 스킬](https://songyonggyu4006.github.io/commit-sip/blog/2026-12-07-icm-architect.html)
 - [에이전트가 종이 팝업 스타일 씬을 만들게 하는 papercraft, 설치 없이 돌려 봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-12-03-papercraft.html)
 - [MiniMind: 64M LLM을 2시간에 키워 보는 초소형 오픈소스](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-30-minimind.html)
 - [PeakCut, 긴 영상에서 클립 찾아 자막 붙여 주는 오픈소스를 설치 없이 돌려 봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-26-peakcut.html)
@@ -31,7 +32,6 @@
 - [pixelfx, 설치 없이 받아서 돌려 봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-16-pixelfx.html)
 - [Pinky: AI에 제 폰을 맡기려면](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-16-pinky.html)
 - [Claude-BugHunter 직접 돌려보기](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-16-claude-bughunter.html)
-- [reflota: 디스크에서 지운 파일 복구하는 오픈소스, 설치 없이 직접 돌려 봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-14-reflota.html)
 
 ## 앱 실험실
 
