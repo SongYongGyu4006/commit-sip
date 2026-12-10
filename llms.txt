@@ -20,6 +20,7 @@
 
 ## 최근 글
 
+- [oMLX: 로컬 AI 모델 서버, 직접 설치 없이 돌려봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-12-10-omlx.html)
 - [icm-architect 받아서 돌려봤다: 작업이 폴더 구조가 되는 스킬](https://songyonggyu4006.github.io/commit-sip/blog/2026-12-07-icm-architect.html)
 - [에이전트가 종이 팝업 스타일 씬을 만들게 하는 papercraft, 설치 없이 돌려 봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-12-03-papercraft.html)
 - [MiniMind: 64M LLM을 2시간에 키워 보는 초소형 오픈소스](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-30-minimind.html)
@@ -31,7 +32,6 @@
 - [uv 0.13.9 소스를 받아 인터넷 없이 직접 돌려 본 기록](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-19-uv.html)
 - [pixelfx, 설치 없이 받아서 돌려 봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-16-pixelfx.html)
 - [Pinky: AI에 제 폰을 맡기려면](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-16-pinky.html)
-- [Claude-BugHunter 직접 돌려보기](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-16-claude-bughunter.html)
 
 ## 앱 실험실
 
