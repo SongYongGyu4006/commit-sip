@@ -2,10 +2,10 @@
  "id": "hn_front",
  "name": "Hacker News 1면",
  "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=50",
- "fetched_at": "2026-12-17T04:04:05",
+ "fetched_at": "2026-12-18T04:02:35",
  "terms": "HN Algolia 공개 API",
  "cors": true,
  "items": 30,
- "bytes": 32819,
+ "bytes": 44416,
  "trimmed": false
 }
