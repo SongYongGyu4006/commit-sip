@@ -20,6 +20,7 @@
 
 ## 최근 글
 
+- [구독 해지, 숨은 메뉴를 찾는 표를 받아서 직접 살펴봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-12-21-cancel-without-pain.html)
 - [영국 정부가 만든 LLM 평가 프레임워크 Inspect AI를 직접 받아서 살펴봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-12-14-inspect-ai.html)
 - [iPad Pro 2020에 리눅스를 얹는 방법: 실제로 받아서 살펴봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-12-14-a12z-linux.html)
 - [oMLX: 로컬 AI 모델 서버, 직접 설치 없이 돌려봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-12-10-omlx.html)
@@ -31,7 +32,6 @@
 - [AI 상사가 나를 서브에이전트로 착각하는 게임 worker755, 설치 없이 돌려봤다](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-23-worker755.html)
 - [로컬 Mac 코딩 에이전트 localcode, 설치 없이 직접 살펴본 기록](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-23-localcode.html)
 - [GTA VI, Xbox 패키지 직접 맥에서 살펴본 기록](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-23-leonida.html)
-- [uv 0.13.9 소스를 받아 인터넷 없이 직접 돌려 본 기록](https://songyonggyu4006.github.io/commit-sip/blog/2026-11-19-uv.html)
 
 ## 앱 실험실
 
