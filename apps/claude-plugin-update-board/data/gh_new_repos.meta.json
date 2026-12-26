@@ -1,11 +1,11 @@
 {
  "id": "gh_new_repos",
  "name": "GitHub 최근 인기 저장소",
- "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-19&sort=stars&order=desc&per_page=50",
- "fetched_at": "2026-12-26T04:01:27",
+ "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-20&sort=stars&order=desc&per_page=50",
+ "fetched_at": "2026-12-27T04:03:46",
  "terms": "GitHub API(키 없이 분당 10회)",
  "cors": true,
  "items": 50,
- "bytes": 286269,
+ "bytes": 283855,
  "trimmed": false
 }
